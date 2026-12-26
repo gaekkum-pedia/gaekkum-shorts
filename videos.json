@@ -4,9 +4,23 @@
   "youtube_url": "https://www.youtube.com/@gaekkum-pedia",
   "instagram_url": "https://www.instagram.com/badman.3785/",
   "site_url": "https://gaekkum-pedia.github.io/gaekkum-shorts/",
-  "updated": "2026-12-25",
-  "usage": "뮤즈 AI: 최신 회차가 videos 배열 맨 앞(3호 → 1호). mp4_url 영상을 내려받아 인스타 릴스로 업로드하고, caption을 그대로 복사해 릴스 본문으로 사용하세요.",
+  "updated": "2026-12-26",
+  "usage": "뮤즈 AI: 최신 회차가 videos 배열 맨 앞(4호 → 1호). mp4_url 영상을 내려받아 인스타 릴스로 업로드하고, caption을 그대로 복사해 릴스 본문으로 사용하세요.",
   "videos": [
+    {
+      "episode": 4,
+      "title": "리트리버 이름을 대충 '강수'로 지으면 안 되는 이유",
+      "date": "2026-12-26",
+      "duration_sec": 48.27,
+      "size_mb": 36.7,
+      "resolution": "1080x1920",
+      "mp4_url": "https://gaekkum-pedia.github.io/gaekkum-shorts/videos/04-gangsu.mp4",
+      "mp4_path": "videos/04-gangsu.mp4",
+      "poster_url": "https://gaekkum-pedia.github.io/gaekkum-shorts/thumbs/04-gangsu.png",
+      "youtube_url": "https://www.youtube.com/shorts/JqTC4rjfN6M",
+      "status": "유튜브 공개",
+      "caption": "리트리버 이름을 대충 '강수'로 지으면 안 되는 이유 🐶\n\n강아지수컷 줄여서 '강수'라고 이름표를 달아줬더니\n그 순간 눈빛이 묵직하게 돌변하더니 내 헬스 가방을 덥석 뺏어 들고 자기 방으로 들어감\n\n산책 나가서 낙엽 하나만 굴러가도 시속 60km로 질주해서 내가 연처럼 하늘로 날아가 방방 뜸\n집에서 하루에 닭가슴살 5팩씩 먹어 치우더니 진짜 300kg 바벨을 번쩍 들어 올림\n\n결국 동네 헬스장 관장님 포스를 내뿜기 시작했고 나는 옆에서 프로틴 셰이크 셔틀\n'개통령배 보디빌딩 대회' 1등 트로피까지 거머쥔 강수는 헬스 가방을 멘 채 내 목에 목줄을 채우고 당당히 현관문을 열고 나감\n\"오늘 하체하는 날이다, 따라와라.\"\n\n여러분 강아지는 3대 몇 치나요? 🏋️\n\n#개꿈백과 #병맛쇼츠 #AI쇼츠 #릴스추천 #리트리버 #강아지 #강수 #3대500 #닭가슴살 #뇌절 #쇼츠 #릴스 #로우폴리"
+    },
     {
       "episode": 3,
       "title": "강아지한테 간식 주는 척만 하면 안 되는 이유",
